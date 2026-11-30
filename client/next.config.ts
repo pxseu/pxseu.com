@@ -65,6 +65,7 @@ const permissionsPolicy = [
 ].join(", ");
 
 const nextConfig: NextConfig = {
+	output: "export",
 	agentRules: false,
 	allowedDevOrigins: ["hori"],
 	async headers() {
