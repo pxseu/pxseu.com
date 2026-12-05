@@ -1,6 +1,7 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import type { NextConfig } from "next";
+import { withExportRoutes } from "next-export-routes";
 
 const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
 const isDevelopment = process.env.NODE_ENV !== "production";
@@ -121,4 +122,4 @@ const nextConfig: NextConfig = {
 	},
 };
 
-export default nextConfig;
+export default withExportRoutes(nextConfig);
