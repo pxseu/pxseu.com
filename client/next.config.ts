@@ -109,6 +109,10 @@ export default withExportRoutes({
 						key: "Origin-Agent-Cluster",
 						value: "?1",
 					},
+					{
+						key: "Strict-Transport-Security",
+						value: "max-age=31536000; includeSubDomains; preload",
+					},
 				],
 			},
 		];
