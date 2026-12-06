@@ -1,6 +1,5 @@
 import path from "node:path";
 import { fileURLToPath } from "node:url";
-import type { NextConfig } from "next";
 import { withExportRoutes } from "next-export-routes";
 
 const repoRoot = path.join(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -65,7 +64,7 @@ const permissionsPolicy = [
 	"xr-spatial-tracking=()",
 ].join(", ");
 
-const nextConfig: NextConfig = {
+export default withExportRoutes({
 	output: "export",
 	agentRules: false,
 	allowedDevOrigins: ["hori"],
@@ -120,6 +119,4 @@ const nextConfig: NextConfig = {
 	images: {
 		unoptimized: true,
 	},
-};
-
-export default withExportRoutes(nextConfig);
+});
